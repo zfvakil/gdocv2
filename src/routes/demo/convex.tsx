@@ -56,7 +56,7 @@ function ConvexTodos() {
         <div className="bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl border border-green-200/50 p-8 mb-6">
           <div className="text-center">
             <h1 className="text-4xl font-bold text-green-800 mb-2">
-              Convex Todosssssssssssss
+              Convex Todos
             </h1>
             <p className="text-green-600 text-lg">Powered by real-time sync</p>
             {totalCount > 0 && (
